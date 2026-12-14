@@ -64,13 +64,12 @@
 
 ## 💼 Expériences récentes
 
-| Poste | Entreprise | Période |
+| Poste | Entreprise | Durée |
 | --- | --- | --- |
-| Développeur full-stack | [AfterImmo Stay](https://stay.afterimmo.com/) (VDG Groupe) | Sept. 2026 – aujourd'hui |
-| Développeur full-stack, consultant | [Arato](https://agent.arato.mg/) : plateforme d'orchestration d'agents IA | Juil. – sept. 2026 |
-| Développeur full-stack | Mediaiko : gestion médicale basée sur [OpenMRS](https://openmrs.org/) | Févr. – juin 2026 |
-| Développeur full-stack | [ENI](https://eni.mg/) : refonte du système applicatif interne | Mai 2024 – déc. 2025 |
-| Développeur backend et DevOps (stage) | Cloudewi | Juin – oct. 2023 |
+| Développeur full-stack, consultant | [Arato](https://agent.arato.mg/) : plateforme d'orchestration d'agents IA | 3 mois |
+| Développeur full-stack | Mediaiko : gestion médicale basée sur [OpenMRS](https://openmrs.org/) | 5 mois |
+| Développeur full-stack | [ENI](https://eni.mg/) : refonte du système applicatif interne | 1 an et 8 mois |
+| Développeur backend et DevOps (stage) | Cloudewi | 5 mois |
 
 ## 🚀 Projets
 
