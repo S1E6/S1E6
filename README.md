@@ -1,8 +1,7 @@
-# Salut, moi c'est Elysé 👋
+# Salut, moi c'est Elysé 
 
 **Développeur full-stack** basé à Madagascar. Je construis des applications web complètes, du schéma de données jusqu'à l'interface.
 
-- 🔭 Actuellement : développeur full-stack chez **[AfterImmo Stay](https://stay.afterimmo.com/)** (VDG Groupe), un SaaS de réservation en marque blanche pour conciergeries et hôtels (télétravail, Abidjan)
 - 🎓 Master professionnel en informatique (Génie logiciel et bases de données), [École Nationale d'Informatique](https://eni.mg/), Fianarantsoa
 - 🤖 Je m'intéresse aussi à l'IA appliquée : RAG, Ollama, API OpenAI, orchestration d'agents
 - 🌐 Portfolio : [elyse-raf.site](https://elyse-raf.site)
