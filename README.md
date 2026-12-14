@@ -11,15 +11,15 @@
 
 **Frontend**
 
-[![Frontend](https://skillicons.dev/icons?i=ts,js,react,vue,angular,redux,tailwind,sass,vite,html,css)](#)
+[![Frontend](https://skillicons.dev/icons?i=ts,js,react,vue,angular,redux,tailwind,sass,vite,html,css)](https://elyse-raf.site/#competences)
 
 **Backend**
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,java,python,django,fastapi,php,laravel,symfony,cs,dotnet,prisma)](#)
+[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,java,python,django,fastapi,php,laravel,symfony,cs,dotnet,prisma)](https://elyse-raf.site/#competences)
 
 **Bases de données, DevOps et outils**
 
-[![DevOps](https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,kubernetes,githubactions,jenkins,nginx,aws,linux,git,jest,figma)](#)
+[![DevOps](https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,kubernetes,githubactions,jenkins,nginx,aws,linux,git,jest,figma)](https://elyse-raf.site/#competences)
 
 ## 💼 Expériences récentes
 
