@@ -5,6 +5,7 @@
 - 🔭 Actuellement : développeur full-stack chez **[AfterImmo Stay](https://stay.afterimmo.com/)** (VDG Groupe), un SaaS de réservation en marque blanche pour conciergeries et hôtels (télétravail, Abidjan)
 - 🎓 Master professionnel en informatique (Génie logiciel et bases de données), [École Nationale d'Informatique](https://eni.mg/), Fianarantsoa
 - 🤖 Je m'intéresse aussi à l'IA appliquée : RAG, Ollama, API OpenAI, orchestration d'agents
+- 🌐 Portfolio : [elyse-raf.site](https://elyse-raf.site)
 - 📫 Me contacter : [elyserafano.1844@gmail.com](mailto:elyserafano.1844@gmail.com)
 
 ## 🛠️ Stack
