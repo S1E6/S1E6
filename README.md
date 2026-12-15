@@ -9,7 +9,7 @@
 - Portfolio : [elyse-raf.site](https://elyse-raf.site)
 - Me contacter : [elyserafano.1844@gmail.com](mailto:elyserafano.1844@gmail.com)
 
-## 🛠️ Stack
+##  Stack
 
 **Frontend**
 
@@ -64,17 +64,7 @@
 <a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="24" height="24" /></a>
 </p>
 
-## 💼 Expériences récentes
-
-| Poste | Entreprise | Durée |
-| --- | --- | --- |
-| Développeur full-stack | [AfterImmo Stay](https://stay.afterimmo.com/) (VDG Groupe) | Depuis sept. 2026 |
-| Développeur full-stack, Dev IA | [Arato](https://agent.arato.mg/) : plateforme d'orchestration d'agents IA | 3 mois |
-| Développeur full-stack | Mediaiko : gestion médicale basée sur [OpenMRS](https://openmrs.org/) | 5 mois |
-| Développeur full-stack | [ENI](https://eni.mg/) : refonte du système applicatif interne | 1 an et 8 mois |
-| Développeur backend et DevOps (stage) | Cloudewi | 5 mois |
-
-## 🚀 Projets
+## Projets
 
 - **[My Passion Madagascar](https://mypassion.mg/)** : site vitrine piloté par un CMS sur mesure (TanStack Start, NestJS, Prisma, PostgreSQL, MinIO, Docker, Nginx)
 - **[Ivoire Pool](https://ivoire-pool-elyraf.vercel.app/)** : site vitrine intégré au pixel près depuis Figma, animé au défilement (React, Vite, Tailwind, Framer Motion)
