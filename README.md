@@ -7,6 +7,8 @@
 - 🌐 Portfolio : [elyse-raf.site](https://elyse-raf.site)
 - 📫 Me contacter : [elyserafano.1844@gmail.com](mailto:elyserafano.1844@gmail.com)
 
+<img src="https://komarev.com/ghpvc/?username=S1E6&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="Vues du profil" />
+
 ## 🛠️ Stack
 
 **Frontend**
