@@ -1,21 +1,21 @@
-<img src="https://komarev.com/ghpvc/?username=S1E6&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="Vues du profil" />
+<img src="https://komarev.com/ghpvc/?username=S1E6&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
-# Salut, moi c'est Elysé 
+# Hi, I'm Elysé
 
-**Développeur full-stack** basé à Madagascar. Je construis des applications web complètes, du schéma de données jusqu'à l'interface.
+**Full-stack developer** based in Madagascar. I build complete web applications, from the data model to the user interface.
 
-- Master professionnel en informatique (Génie logiciel et bases de données), [École Nationale d'Informatique](https://eni.mg/), Fianarantsoa
-- Je m'intéresse aussi à l'IA appliquée : RAG, Ollama, API OpenAI, orchestration d'agents
-- Portfolio : [elyse-raf.site](https://elyse-raf.site)
-- Me contacter : [elyserafano.1844@gmail.com](mailto:elyserafano.1844@gmail.com)
+- Professional Master's degree in Computer Science (Software Engineering and Databases), [École Nationale d'Informatique](https://eni.mg/), Fianarantsoa
+- Also interested in applied AI: RAG, Ollama, the OpenAI API, agent orchestration
+- Portfolio: [elyse-raf.site](https://elyse-raf.site)
+- Contact me: [elyserafano.1844@gmail.com](mailto:elyserafano.1844@gmail.com)
 
-##  Stack
+## Stack
 
 **Frontend**
 
 <p>
 <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="24" height="24" /></a>
-<a href="https://developer.mozilla.org/fr/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="24" height="24" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="24" height="24" /></a>
 <a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" alt="React" width="24" height="24" /></a>
 <a href="https://vuejs.org/" title="Vue.js"><img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" width="24" height="24" /></a>
 <a href="https://angular.dev/" title="Angular"><img src="https://skillicons.dev/icons?i=angular" alt="Angular" width="24" height="24" /></a>
@@ -23,8 +23,8 @@
 <a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="24" height="24" /></a>
 <a href="https://sass-lang.com/" title="Sass"><img src="https://skillicons.dev/icons?i=sass" alt="Sass" width="24" height="24" /></a>
 <a href="https://vite.dev/" title="Vite"><img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="24" height="24" /></a>
-<a href="https://developer.mozilla.org/fr/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" width="24" height="24" /></a>
-<a href="https://developer.mozilla.org/fr/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS" width="24" height="24" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" width="24" height="24" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS" width="24" height="24" /></a>
 </p>
 
 **Backend**
@@ -46,7 +46,7 @@
 <a href="https://www.prisma.io/" title="Prisma"><img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="24" height="24" /></a>
 </p>
 
-**Bases de données, DevOps et outils**
+**Databases, DevOps and tools**
 
 <p>
 <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="24" height="24" /></a>
@@ -64,8 +64,8 @@
 <a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="24" height="24" /></a>
 </p>
 
-## Projets
+## Projects
 
-- **[My Passion Madagascar](https://mypassion.mg/)** : site vitrine piloté par un CMS sur mesure (TanStack Start, NestJS, Prisma, PostgreSQL, MinIO, Docker, Nginx)
-- **[Ivoire Pool](https://ivoire-pool-elyraf.vercel.app/)** : site vitrine intégré au pixel près depuis Figma, animé au défilement (React, Vite, Tailwind, Framer Motion)
-- **[Crime Investigation IA](https://github.com/S1E6/crimer-investigation-IA)** : outil d'aide à l'investigation criminelle avec interface graphique (Python)
+- **[My Passion Madagascar](https://mypassion.mg/)**: showcase website driven by a custom-built CMS (TanStack Start, NestJS, Prisma, PostgreSQL, MinIO, Docker, Nginx)
+- **[Ivoire Pool](https://ivoire-pool-elyraf.vercel.app/)**: pixel-perfect showcase website built from Figma, with scroll animations (React, Vite, Tailwind, Framer Motion)
+- **[Crime Investigation IA](https://github.com/S1E6/crimer-investigation-IA)**: criminal investigation support tool with a graphical interface (Python)
