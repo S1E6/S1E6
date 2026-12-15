@@ -66,6 +66,9 @@
 
 ## Projects
 
+- **[AfterImmo Stay](https://stay.afterimmo.com/)**: white-label booking SaaS for concierge services and hotels, in production, with Stripe Connect payments, Channex channel manager sync and SSO (React, TypeScript, Express, MongoDB, PostgreSQL, AWS S3, Docker)
+- **[Arato Agent](https://agent.arato.mg/)**: AI agent orchestration platform (React, Mantine, NestJS, TypeScript, Prisma, PostgreSQL, OpenAI, Docker)
+- **[ENI website](https://eni.mg/)**: re-engineering and modernisation of the internal web application system of the École Nationale d'Informatique (React, Redux, NestJS, TypeORM, PostgreSQL, AWS S3, Docker)
 - **[My Passion Madagascar](https://mypassion.mg/)**: showcase website driven by a custom-built CMS (TanStack Start, NestJS, Prisma, PostgreSQL, MinIO, Docker, Nginx)
 - **[Ivoire Pool](https://ivoire-pool-elyraf.vercel.app/)**: pixel-perfect showcase website built from Figma, with scroll animations (React, Vite, Tailwind, Framer Motion)
 - **[Crime Investigation IA](https://github.com/S1E6/crimer-investigation-IA)**: criminal investigation support tool with a graphical interface (Python)
